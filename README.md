@@ -167,4 +167,4 @@ To cite ProtoNeo in your work, use GitHub's **Cite this repository** button on [
 
 [AGPL-3.0](LICENSE). Copyright 2026 Anthony Kougkas; see [NOTICE](NOTICE).
 
-Part of PanStudio. Questions: contact@pancode.dev
+Part of Panmorphic. Questions: contact@pancode.dev
