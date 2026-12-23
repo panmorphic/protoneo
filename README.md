@@ -161,7 +161,7 @@ Database migrations run transactionally. Unsupported schema versions are rejecte
 
 ## Citing
 
-To cite ProtoNeo in your work, use GitHub's **Cite this repository** button on [the repository page](https://github.com/PanStudio/protoneo). It gives APA and BibTeX entries from the repository's `CITATION.cff`.
+To cite ProtoNeo in your work, use GitHub's **Cite this repository** button on [the repository page](https://github.com/panmorphic/protoneo). It gives APA and BibTeX entries from the repository's `CITATION.cff`.
 
 ## License
 
