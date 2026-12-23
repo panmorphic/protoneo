@@ -2,7 +2,7 @@
 
 ## v0.3.1 — 2026-12-02
 
-Review quality, an acting audit and reliable finalization. The repository moved to [PanStudio/protoneo](https://github.com/panmorphic/protoneo).
+Review quality, an acting audit and reliable finalization. The repository moved to [panmorphic/protoneo](https://github.com/panmorphic/protoneo).
 
 - Review panels assess the submitted work on its merits. The weakness quota, the default rejection case and target acceptance rates are gone, and only a listed weakness can cap merit. The gate tests the decisive concern and the decisive strength alike.
 - Every audit finding gets a disposition, and grounded findings are repaired once. Send-backs keep the reviewer's judgment, and sign-off shows open audit findings. A tick changed after signing asks for a new signature.
